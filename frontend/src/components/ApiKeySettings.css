@@ -1,0 +1,103 @@
+.api-key-settings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.welcome-card {
+  background: white;
+  border-radius: 16px;
+  padding: 50px;
+  max-width: 600px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.welcome-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.welcome-card h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.welcome-desc {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.api-key-form {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.btn-submit {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.button-group .btn {
+  flex: 1;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.help-text {
+  text-align: left;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.help-text p {
+  margin-bottom: 10px;
+}
+
+.help-text strong {
+  color: #333;
+}
+
+.help-text ol {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.help-text li {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.help-text a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.help-text a:hover {
+  text-decoration: underline;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+}

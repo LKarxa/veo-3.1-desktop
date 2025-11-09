@@ -1,0 +1,33 @@
+# 构建输出
+build/
+dist/
+
+# 依赖目录
+node_modules/
+frontend/node_modules/
+
+# Go 模块缓存
+go.sum
+
+# 日志文件
+*.log
+logs/
+
+# 配置文件（包含敏感信息）
+*.env
+.env.local
+config.json
+api_keys.json
+
+# 用户数据
+~/.veo-desktop/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
